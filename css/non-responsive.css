@@ -135,22 +135,34 @@ body {
   }
 }
 
-/* Keep the navbar on one line on the narrowest phones */
-@media (max-width: 380px) {
-  .navbar-nav > li > a {
-    padding: 15px 10px;
+/* Keep the navbar on one line on phones. The site name already links home. */
+@media (max-width: 479px) {
+  .navbar-nav > .nav-home {
+    display: none;
   }
-}
-@media (max-width: 350px) {
   .navbar-collapse {
     padding-right: 0;
     padding-left: 0;
   }
+  .navbar-nav > li > a {
+    padding: 15px 9px;
+  }
+}
+@media (max-width: 389px) {
   .navbar-brand {
-    padding-right: 8px;
+    padding-right: 6px;
     font-size: 16px;
   }
   .navbar-nav > li > a {
     padding: 15px 7px;
+  }
+}
+@media (max-width: 350px) {
+  .navbar-brand {
+    font-size: 15px;
+  }
+  .navbar-nav > li > a {
+    padding: 15px 4px;
+    font-size: 13px;
   }
 }
