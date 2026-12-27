@@ -10,13 +10,13 @@ p.bibitem {
   text-indent: -20px;
 }
 
-/* App screenshots: one row of equal height, or two rows on phones */
+/* App screenshots: a small strip of equal height */
 .screenshots {
   display: flex;
-  flex-wrap: wrap;
   align-items: flex-start;
-  gap: 15px;
-  margin: 15px 0 25px;
+  gap: 10px;
+  max-width: 400px;
+  margin: 10px 0 20px;
 }
 
 .screenshots img {
@@ -24,19 +24,10 @@ p.bibitem {
   min-width: 0;
   height: auto;
   border: 1px solid #ddd;
-  border-radius: 12px;
+  border-radius: 8px;
 }
 
 .screenshots img.wide {
   flex-grow: 1.279;
   border-radius: 9% / 11.5%; /* follows the drawer's own corners */
-}
-
-@media (max-width: 767px) {
-  .screenshots img {
-    flex: 1 1 40%;
-  }
-  .screenshots img.wide {
-    flex-basis: 100%;
-  }
 }
