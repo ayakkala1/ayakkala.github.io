@@ -9,3 +9,25 @@ p.bibitem {
   margin: 20px;
   text-indent: -20px;
 }
+
+/* App screenshots: a small strip of equal height */
+.screenshots {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  max-width: 400px;
+  margin: 10px 0 20px;
+}
+
+.screenshots img {
+  flex: 0.461 1 0;
+  min-width: 0;
+  height: auto;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.screenshots img.wide {
+  flex-grow: 1.279;
+  border-radius: 9% / 11.5%; /* follows the drawer's own corners */
+}
