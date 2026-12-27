@@ -169,16 +169,25 @@ tr/a-z/abcdefghijklmnoaykl@gmi.co/;
 print;
                 </pre>
 
-                <p>
+                <p id="email">
                 &#97;&#121;&#97;&#107;&#107;&#97;&#108;&#97;&#64;&#103;&#109;&#97;&#105;&#108;(dot)&#99;&#111;&#109;
-                </p>
-
-                <p>
-                <a href="https://github.com/ayakkala1">My GitHub</a>
                 </p>
             </div>
 
         </div> <!-- /container -->
+
+        <!-- Turn the "(dot)" address into a link, so it is not in the page source for scrapers -->
+        <script>
+            (function () {
+                var el = document.getElementById('email');
+                var address = el.textContent.trim().replace('(dot)', '.');
+                var link = document.createElement('a');
+                link.href = 'mailto:' + address;
+                link.textContent = address;
+                el.textContent = '';
+                el.appendChild(link);
+            })();
+        </script>
 
     </body>
 </html>
