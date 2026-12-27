@@ -9,3 +9,34 @@ p.bibitem {
   margin: 20px;
   text-indent: -20px;
 }
+
+/* App screenshots: one row of equal height, or two rows on phones */
+.screenshots {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 15px;
+  margin: 15px 0 25px;
+}
+
+.screenshots img {
+  flex: 0.461 1 0;
+  min-width: 0;
+  height: auto;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+}
+
+.screenshots img.wide {
+  flex-grow: 1.279;
+  border-radius: 9% / 11.5%; /* follows the drawer's own corners */
+}
+
+@media (max-width: 767px) {
+  .screenshots img {
+    flex: 1 1 40%;
+  }
+  .screenshots img.wide {
+    flex-basis: 100%;
+  }
+}
