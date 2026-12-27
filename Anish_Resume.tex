@@ -1,0 +1,72 @@
+\documentclass{resume}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+%\setlist{nolistsep,leftmargin=*}
+\usepackage[left=0.75in,top=0.2in,right=0.75in,bottom=0.6in]{geometry}
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}}
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+\name{Anish Yakkala}
+\address{\small (408) 872-2279 \hfill \small ayakkala@gmail.com}
+\address{\small https://github.com/ayakkala1 \hfill \small
+\url{https://ayakkala1.github.io/ayakkala.github.io/}}
+
+\begin{document}
+
+\begin{rSection}{Professional Summary}
+Software Engineer at Robinhood with 5+ years of experience building and operating large-scale data platforms. Specializes in distributed systems, cloud-native architectures, and petabyte-scale stream processing. At Apple, designed and deployed globally distributed services vending 28B+ taskings per month across 1B+ devices, and led Flink-based ETL platforms processing over 3 PB/day. Strong background in data lake architectures, real-time analytics, and cross-functional technical leadership.
+\end{rSection}
+
+\begin{rSection}{Work Experience}
+
+\begin{rSubsection}{\underline{Robinhood}}{2026 - Present}{Software Engineer - Data Streaming}{}
+
+\item Building streaming infrastructure and platform systems that support reliable, large-scale data movement across Robinhood.
+
+\end{rSubsection}
+
+\begin{rSubsection}{\underline{Apple Inc.}}{Aug 2021 - 2026}{Software Engineer - Core Reporting}{Cupertino, CA}
+
+\textit{Built and operated Apple's modern log collection \& tasking platform, responsible for OS stability of 1B+ devices.}
+\newline
+\item \textbf{Device Configuration at Global Scale:} Designed and owned a globally distributed configuration service handling 28B+ taskings per month, securely vending telemetry collection policies to over 1B Apple devices. Built using reactive Spring WebFlux with R2DBC and a dual-cache strategy to achieve low-latency, high-availability delivery at global scale.
+
+\item \textbf{Petabyte-Scale Stream Processing:} Built and ran large-scale Apache Flink ETL pipelines processing 3+ PB/day of device telemetry, powering real-time analytics and diagnostic insights for Apple's Software Engineering organization.
+
+\item \textbf{Cloud-Native Data Platform Leadership:} Led Apple Cloud Object Storage (ACOS) adoption for the Software Engineering organization, coordinating across Spark, Flink, Unified Auth, and storage backend teams. Removed critical production blockers and established ACOS as the scalable, compliant backend for petabytes of diagnostic data.
+
+
+\item \textbf{Data Lake Modernization:} Architected Iceberg-based data lakes on ACOS/S3, converting compressed JSON archives into queryable Parquet tables. Designed a Splunk sidecar pattern for Flink to enable real-time log streaming and significantly improve pipeline observability.
+
+\item \textbf{Pipeline Orchestration \& Data Transformation:} Leveraged Apache Airflow to schedule and orchestrate data pipelines for compaction, retention enforcement, and lifecycle management of Iceberg tables.
+
+\item \textbf{Large-Scale Migrations:} Led large-scale platform migrations from legacy Python 2 MapReduce and Samza jobs to Java 17 Flink and Python 3 PySpark. Drove the data lake transition from HDFS to cloud object storage (S3/Ceph), migrating petabytes of diagnostic logs with zero downtime. Coordinated cross-team efforts to migrate downstream consumers and refactor ETL pipelines for a fully cloud-native architecture.
+
+
+\end{rSubsection}
+
+\end{rSection}
+
+\begin{rSection}{Education}
+
+{\bf California Polytechnic State University SLO} \hfill {\em Sept 2017 - June 2021}
+
+Bachelor of Science in \textbf{Statistics}
+\\ Minors in \textbf{Data Science} \& \textbf{Mathematics}
+
+\textbf{Awards:} Helen V. Sandercock Scholarship (Scholastic Excellence), Joyce Curry-Daly and James Daly Scholarship, Herbert E. Collins Scholarship (Promise in Industry). President's List 2017-2020.
+
+\end{rSection}
+
+\begin{rSection}{Technical Skills}
+
+\textbf{Languages:} Java, Python, Scala
+
+\textbf{Frameworks \& Technologies:} Apache Flink, Apache Spark, Spring (WebFlux, R2DBC), Kafka, Apache Airflow, Terraform
+
+\textbf{Data \& Storage:} Apache Iceberg, Parquet, S3, Ceph, PostgreSQL, MySQL
+
+\textbf{Tools \& Platforms:} Splunk, Prometheus, Docker, Kubernetes
+
+\end{rSection}
+
+\end{document}
