@@ -27,6 +27,10 @@ p.bibitem {
   border-radius: 8px;
 }
 
+.screenshots img:only-child {
+  flex-grow: 1;
+}
+
 .screenshots img.wide {
   flex-grow: 1.279;
   border-radius: 9% / 11.5%; /* follows the drawer's own corners */
